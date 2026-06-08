@@ -1,0 +1,10 @@
+{
+  "name": "Rota Livre",
+  "description": "Rota Livre - GPS Inteligente com IA, Central de Alertas e Gestão de Frota.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
